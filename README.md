@@ -11,6 +11,9 @@
 | android_manifest | .repo/manifests | 上游标签、仓库与提交映射 |
 | android_build | build/make | 选择 AOSP system_server 类路径，保留 inline 内核与 OTA 规则 |
 | android_build_soong | build/soong | 硬件构建扩展，允许纯 AOSP 的资源叠加层只链接 framework-res |
+| android_art | art | CP2A 上移植运行时生成的应用镜像只读保护 |
+| android_packages_modules_Bluetooth | packages/modules/Bluetooth | CP2A 上移植 L2CAP 长度校验修复 |
+| android_packages_services_Telephony | packages/services/Telephony | CP2A 上移植 USSD 用户隔离、呼叫转移联系人访问校验及卫星授权异常修复 |
 | android_frameworks_native | frameworks/native | 从 Lineage 移植 libgui_vendor，供 vendor 图形兼容库链接 |
 | android_frameworks_av | frameworks/av | 合并 Google CP2A 发布线与 11 月安全媒体修复，移植动态 HIDL USB 音频路由修复 |
 | android_vendor_wuwa | vendor/wuwa | 手机产品配置、阿布开机画面和 OTA 目标 |

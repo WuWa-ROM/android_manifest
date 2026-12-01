@@ -88,4 +88,10 @@
   <project path="external/json-c" name="LineageOS/android_external_json-c" remote="github" revision="53b84fa96d174d7debafa3ac560dc36271872637" upstream="refs/heads/lineage-24.0" />
   <project path="external/ant-wireless/hidl" name="LineageOS/android_external_ant-wireless_hidl" remote="github" revision="ce589dc08e4215b063bfac73eb7b9b52cf46d944" upstream="refs/heads/lineage-24.0" />
   <project path="vendor/qcom/opensource/healthd-ext" name="LineageOS/android_vendor_qcom_opensource_healthd-ext" remote="github" revision="9bdd090e6b5797d339e96b060c03412f36993554" upstream="refs/heads/lineage-24.0" />
+  <remove-project name="platform/art" path="art" />
+  <project path="art" name="android_art" remote="wuwa" revision="0c1e65fb2d229aeaab89eb8a21c45066024f0633" upstream="refs/heads/lily" />
+  <remove-project name="platform/packages/modules/Bluetooth" path="packages/modules/Bluetooth" />
+  <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="wuwa" revision="0c921c3a8b42235389783eba1cc64bcb286f4248" upstream="refs/heads/lily" />
+  <remove-project name="platform/packages/services/Telephony" path="packages/services/Telephony" />
+  <project path="packages/services/Telephony" name="android_packages_services_Telephony" remote="wuwa" revision="8366c048192c67896dbeb1749e77315e2078005c" upstream="refs/heads/lily" />
 </manifest>
