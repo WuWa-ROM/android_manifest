@@ -99,7 +99,7 @@
   <remove-project name="platform/external/e2fsprogs" path="external/e2fsprogs" />
   <project path="external/e2fsprogs" name="LineageOS/android_external_e2fsprogs" remote="github" revision="347a1592a840e193b9c52674227d72c9c3cc1a69" upstream="refs/heads/lineage-24.0" />
   <remove-project name="platform/development" path="development" />
-  <project path="development" name="android_development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" remote="wuwa" revision="3b3f22ed2237c655268d6a37b01a39770fc7e70d" upstream="refs/heads/lily" />
+  <project path="development" name="android_development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" remote="wuwa" revision="3ebab0484a1d7bff33d7eef98a9379ae97d0cb1f" upstream="refs/heads/lily" />
   <remove-project name="platform/frameworks/base" path="frameworks/base" />
   <project path="frameworks/base" name="android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="wuwa" revision="f6557a8a33a38cc8768e05a02c32ffed25a9ef05" upstream="refs/heads/lily" />
   <remove-project name="platform/frameworks/opt/telephony" path="frameworks/opt/telephony" />
