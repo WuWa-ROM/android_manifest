@@ -16,7 +16,7 @@
   <remove-project name="platform/build/soong" path="build/soong" />
   <project path="build/soong" name="LineageOS/android_build_soong" remote="github" revision="9e72ec23b268f6f32465968f541fe71495307a10" upstream="refs/heads/lineage-24.0" />
   <project path="device/lineage/sepolicy" name="LineageOS/android_device_lineage_sepolicy" remote="github" revision="1c531321822c6bf283f8aae6acac6ec23d520996" upstream="refs/heads/lineage-24.0" />
-  <project path="device/meizu/m2391" name="android_device_meizu_m2391" remote="wuwa" revision="a0601186ee23bf3ba0f9e30ae785409de7c5e991" upstream="refs/heads/lily" />
+  <project path="device/meizu/m2391" name="android_device_meizu_m2391" remote="wuwa" revision="a0bd11d7fa11906ef67be0a37a0e8efb123da4b0" upstream="refs/heads/lily" />
   <project path="device/qcom/sepolicy" name="LineageOS/android_device_qcom_sepolicy" remote="github" revision="a8385f33b31aac5ba7f001413f4d67c7c9bf632e" upstream="refs/heads/lineage-24.0" />
   <project path="device/qcom/sepolicy_vndr/sm8550" name="LineageOS/android_device_qcom_sepolicy_vndr" remote="github" revision="3246964ec405f5c7f9c6aa15e7331b4de1c04bbc" upstream="lineage-24.0-caf-sm8550" />
   <remove-project name="platform/external/tinyalsa" path="external/tinyalsa" />
