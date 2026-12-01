@@ -5,7 +5,7 @@
   <remove-project name="platform/bootable/recovery" path="bootable/recovery" />
   <project path="bootable/recovery" name="LineageOS/android_bootable_recovery" remote="github" revision="1cdebe4061372e9abb5dc738002ad6c707f7c534" upstream="refs/heads/lineage-24.0" />
   <remove-project name="platform/build" path="build/make" />
-  <project path="build/make" name="android_build" remote="wuwa" revision="9d0bd47800e10284ee2cd276d761c3f96a8250ec" upstream="refs/heads/lily">
+  <project path="build/make" name="android_build" remote="wuwa" revision="7871b02c65d35e3cfd8b67de62fc837ff6d23f77" upstream="refs/heads/lily">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
