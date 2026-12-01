@@ -76,7 +76,7 @@
   <project path="vendor/qcom/opensource/libvmmem" name="LineageOS/android_vendor_qcom_opensource_libvmmem" remote="github" revision="a4a0b08614eb1de238dd1fbe4cef94213560d5f1" upstream="refs/heads/lineage-24.0" />
   <project path="vendor/qcom/opensource/power" name="LineageOS/android_vendor_qcom_opensource_power" remote="github" revision="2a237fa09a5f410e559ec8b7b3473969ac64d9bb" upstream="refs/heads/lineage-24.0" />
   <project path="vendor/qcom/opensource/usb" name="LineageOS/android_vendor_qcom_opensource_usb" remote="github" revision="0d32cd0034b767aa8a6b5fbc8516570af8cf3e5f" upstream="refs/heads/lineage-24.0" />
-  <project path="vendor/wuwa" name="android_vendor_wuwa" remote="wuwa" revision="831f01454edac633a592e08399f08ae65c5a0377" upstream="refs/heads/lily" />
+  <project path="vendor/wuwa" name="android_vendor_wuwa" remote="wuwa" revision="1ea3efecf81a3457f28d58f1456bd29e0c33c2d2" upstream="refs/heads/lily" />
   <remove-project name="platform/frameworks/av" path="frameworks/av" />
   <project path="frameworks/av" name="android_frameworks_av" remote="wuwa" revision="a6c64809f6f4f8857283c1f8d1132f3a33461b0c" upstream="refs/heads/lily" />
   <remove-project name="kernel/configs" path="kernel/configs" />
