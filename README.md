@@ -4,7 +4,7 @@
 
 ## 源码
 
-`default.xml` 派生自 Google 的 `android-17.0.0_r1`。Framework、SystemUI、Settings、ART 和 Bionic 使用该 AOSP 标签。`snippets/lily.xml` 固定 SM8550 CAF HAL、Flyme vendor、Linux 6.18 内核和模块，并选用 LineageOS 的 Make、Soong、内核打包和旧硬件兼容实现。项目的分仓方式参考 [PixelOS Android 17](https://github.com/PixelOS-AOSP/android_manifest/tree/seventeen)。
+`default.xml` 派生自 Google 的 Android 17 安全标签 `android-security-17.0.0_r3`（2026-11-02）。Framework、SystemUI、Settings、ART 和 Bionic 使用该 AOSP 标签。`snippets/lily.xml` 固定 SM8550 CAF HAL、Flyme vendor、Linux 6.18 内核和模块，并选用 LineageOS 的 Make、Soong、内核打包和旧硬件兼容实现。项目的分仓方式参考 [PixelOS Android 17](https://github.com/PixelOS-AOSP/android_manifest/tree/seventeen)。
 
 | 项目仓 | Android 源码路径 | wuwa 维护内容 |
 | --- | --- | --- |
