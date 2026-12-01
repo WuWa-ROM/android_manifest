@@ -81,4 +81,6 @@
   <project path="frameworks/av" name="android_frameworks_av" remote="wuwa" revision="a6c64809f6f4f8857283c1f8d1132f3a33461b0c" upstream="refs/heads/lily" />
   <remove-project name="kernel/configs" path="kernel/configs" />
   <project path="kernel/configs" name="LineageOS/android_kernel_configs" remote="github" revision="200b3987b78fc25015bf826b281f0c3851daf146" upstream="refs/heads/lineage-24.0" />
+  <remove-project name="platform/external/gptfdisk" path="external/gptfdisk" />
+  <project path="external/gptfdisk" name="LineageOS/android_external_gptfdisk" remote="github" revision="1b4c182411747173deb1a5cccdcdd3d36b87295b" upstream="refs/heads/lineage-24.0" />
 </manifest>
