@@ -94,4 +94,8 @@
   <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="wuwa" revision="0c921c3a8b42235389783eba1cc64bcb286f4248" upstream="refs/heads/lily" />
   <remove-project name="platform/packages/services/Telephony" path="packages/services/Telephony" />
   <project path="packages/services/Telephony" name="android_packages_services_Telephony" remote="wuwa" revision="8366c048192c67896dbeb1749e77315e2078005c" upstream="refs/heads/lily" />
+  <remove-project name="platform/external/mksh" path="external/mksh" />
+  <project path="external/mksh" name="LineageOS/android_external_mksh" remote="github" revision="35d7cce387b94c2a33fd3e64a48301552fce7fd5" upstream="refs/heads/lineage-24.0" />
+  <remove-project name="platform/external/e2fsprogs" path="external/e2fsprogs" />
+  <project path="external/e2fsprogs" name="LineageOS/android_external_e2fsprogs" remote="github" revision="347a1592a840e193b9c52674227d72c9c3cc1a69" upstream="refs/heads/lineage-24.0" />
 </manifest>
