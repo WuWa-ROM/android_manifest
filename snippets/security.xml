@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Google ASB trees whose history includes the Android 17 CP2A release. -->
+  <extend-project name="platform/bionic" path="bionic" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/aac" path="external/aac" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/avb" path="external/avb" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/exfatprogs" path="external/exfatprogs" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/freetype" path="external/freetype" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/hplip" path="external/hplip" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/libcupsfilters" path="external/libcupsfilters" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/libhevc" path="external/libhevc" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/libjxl" path="external/libjxl" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/libpng" path="external/libpng" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/libppd" path="external/libppd" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/tremolo" path="external/tremolo" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/hardware/nxp/nfc" path="hardware/nxp/nfc" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/hardware/nxp/secure_element" path="hardware/nxp/secure_element" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/hardware/st/nfc" path="hardware/st/nfc" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/apps/Car/Settings" path="packages/apps/Car/Settings" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/apps/Contacts" path="packages/apps/Contacts" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/apps/ContactsPicker" path="packages/apps/ContactsPicker" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/apps/ManagedProvisioning" path="packages/apps/ManagedProvisioning" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/apps/TV" path="packages/apps/TV" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/apps/TvSettings" path="packages/apps/TvSettings" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/modules/IntentResolver" path="packages/modules/IntentResolver" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/modules/NeuralNetworks" path="packages/modules/NeuralNetworks" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/modules/Profiling" path="packages/modules/Profiling" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/modules/Telephony" path="packages/modules/Telephony" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/modules/Wifi" path="packages/modules/Wifi" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/modules/adb" path="packages/modules/adb" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/providers/DownloadProvider" path="packages/providers/DownloadProvider" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/providers/MediaProvider" path="packages/providers/MediaProvider" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/services/BuiltInPrintService" path="packages/services/BuiltInPrintService" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/services/Iwlan" path="packages/services/Iwlan" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/services/Mms" path="packages/services/Mms" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/system/gsid" path="system/gsid" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/system/libfmq" path="system/libfmq" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/system/libufdt" path="system/libufdt" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="trusty/lib" path="trusty/user/base" revision="refs/tags/android-security-17.0.0_r3" />
+</manifest>

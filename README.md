@@ -4,11 +4,12 @@
 
 ## 源码
 
-`default.xml` 派生自 Google 的 Android 17 安全标签 `android-security-17.0.0_r3`（2026-11-02）。Framework、SystemUI、Settings、ART 和 Bionic 使用该 AOSP 标签。`snippets/lily.xml` 固定 SM8550 CAF HAL、Flyme vendor、Linux 6.18 内核和模块，并选用 LineageOS 的 Make、Soong、内核打包和旧硬件兼容实现。项目的分仓方式参考 [PixelOS Android 17](https://github.com/PixelOS-AOSP/android_manifest/tree/seventeen)。
+`default.xml` 派生自 Google 的 Android 17 正式版 `android-17.0.0_r1`（CP2A）。`snippets/security.xml` 将已核实可从 CP2A 快进的 Google 仓更新至 `android-security-17.0.0_r3`。`snippets/lily.xml` 固定 SM8550 CAF HAL、Flyme vendor、Linux 6.18 内核和模块，并选用 LineageOS 的 Make、Soong、内核打包和旧硬件兼容实现。项目的分仓方式参考 [PixelOS Android 17](https://github.com/PixelOS-AOSP/android_manifest/tree/seventeen)。
 
 | 项目仓 | Android 源码路径 | wuwa 维护内容 |
 | --- | --- | --- |
 | android_manifest | .repo/manifests | 上游标签、仓库与提交映射 |
+| android_frameworks_av | frameworks/av | 合并 Google CP2A 发布线与 11 月安全媒体修复，移植动态 HIDL USB 音频路由修复 |
 | android_vendor_wuwa | vendor/wuwa | 手机产品配置、阿布开机画面和 OTA 目标 |
 | android_device_meizu_m2391 | device/meizu/m2391 | 产品注册与设备配置 |
 | android_hardware_qcom-caf_common | hardware/qcom-caf/common | 高通音频 multilib 配置 |
@@ -30,7 +31,7 @@ repo init -u "file://$HOME/wuwa/repos/android_manifest" -b lily \
 repo sync -c -j12 --no-clone-bundle
 export SOONG_INCREMENTAL_ANALYSIS=false
 source build/envsetup.sh
-lunch wuwa_m2391 aosp_current userdebug
+lunch wuwa_m2391 cp2a userdebug
 m nothing
 m -j24 wuwa
 ```
