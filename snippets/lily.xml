@@ -16,7 +16,6 @@
   <remove-project name="platform/build/soong" path="build/soong" />
   <project path="build/soong" name="android_build_soong" remote="wuwa" revision="ac4fa110ee48a69cfb6d1d2b3d174bade3d5cdb0" upstream="refs/heads/lily" />
   <project path="device/lineage/sepolicy" name="LineageOS/android_device_lineage_sepolicy" remote="github" revision="1c531321822c6bf283f8aae6acac6ec23d520996" upstream="refs/heads/lineage-24.0" />
-  <project path="device/meizu/m2391" name="baizhi958216/android_device_meizu_m2391" remote="github" revision="ca7b998003cef31e1e127d15d5762123a7a01613" upstream="refs/heads/lily" />
   <project path="device/qcom/sepolicy" name="LineageOS/android_device_qcom_sepolicy" remote="github" revision="a8385f33b31aac5ba7f001413f4d67c7c9bf632e" upstream="refs/heads/lineage-24.0" />
   <project path="device/qcom/sepolicy_vndr/sm8550" name="LineageOS/android_device_qcom_sepolicy_vndr" remote="github" revision="3246964ec405f5c7f9c6aa15e7331b4de1c04bbc" upstream="lineage-24.0-caf-sm8550" />
   <remove-project name="platform/external/tinyalsa" path="external/tinyalsa" />
@@ -32,22 +31,20 @@
   <project path="hardware/libhardware" name="LineageOS/android_hardware_libhardware" remote="github" revision="d7f13275b6a210f56110b46609a2e83b2feccd99" upstream="refs/heads/lineage-24.0" />
   <project path="hardware/lineage/compat" name="LineageOS/android_hardware_lineage_compat" remote="github" revision="f94b92825fe40b51ad03cc000abea3405ed148f4" upstream="refs/heads/lineage-24.0" />
   <project path="hardware/qcom-caf/bootctrl" name="LineageOS/android_hardware_qcom_bootctrl" remote="github" revision="25092672e644459db328b43fd1c7c57cbff65c91" upstream="lineage-24.0-caf" />
-  <project path="hardware/qcom-caf/common" name="android_hardware_qcom-caf_common" remote="wuwa" revision="3ca1445085cc404a43976e84b18974642fee6809" upstream="refs/heads/lily">
+  <project path="hardware/qcom-caf/common" name="LineageOS/android_hardware_qcom-caf_common" remote="github" revision="4c13a7e651086fc4332a609cff64d2af3d4e60fd" upstream="refs/heads/lineage-24.0">
     <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
     <linkfile src="os_pickup_sepolicy_vndr.mk" dest="device/qcom/sepolicy_vndr/SEPolicy.mk" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8550/Android.bp" />
   </project>
-  <project path="hardware/qcom-caf/sm8550/audio/agm" name="android_vendor_qcom_opensource_agm" remote="wuwa" revision="9db1525109b60b2d557e3292e06a098450500b2d" upstream="refs/heads/lily" />
+  <project path="hardware/qcom-caf/sm8550/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" remote="github" revision="6651285685a74501f26d47d84963230c1f7d8d3c" upstream="refs/heads/lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" remote="github" revision="1d2e82222dbc35b9b2cff966281cd2b7a26d081a" upstream="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" remote="github" revision="462d44a916967014c80af1ed323946c623b839e3" upstream="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/audio/primary-hal" name="LineageOS/android_hardware_qcom_audio-ar" remote="github" revision="a674b233f85bb00f48705a72cf2c0f5a43dad045" upstream="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" remote="github" revision="a37a4556aceab0da28a60e21fd1b887fe83347c7" upstream="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/dataipa" name="LineageOS/android_vendor_qcom_opensource_dataipa" remote="github" revision="a964339653ed78a7638b391487aa63b932ce80b6" upstream="lineage-24.0-caf-sm8550" />
-  <project path="hardware/qcom-caf/sm8550/display" name="android_hardware_qcom_display" remote="wuwa" revision="1ae5c09871509ff45c0ab621efb9eaf116aaa1c7" upstream="refs/heads/lily" />
+  <project path="hardware/qcom-caf/sm8550/display" name="LineageOS/android_hardware_qcom_display" remote="github" revision="5f9e226c70fc469587a6b0497ee7c99c5c19156a" upstream="refs/heads/lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/thermal" name="LineageOS/android_hardware_qcom_thermal" remote="github" revision="e2ff2bbb4a90503f88d2caa103fb6ed483601043" upstream="refs/heads/lineage-24.0" />
   <project path="hardware/qcom-caf/wlan" name="LineageOS/android_hardware_qcom_wlan" remote="github" revision="721c1429f40242ab40dfd28ce23a180451ddf2a5" upstream="lineage-24.0-caf" />
-  <project path="kernel/meizu/m2391" name="baizhi958216/android_kernel_meizu_m2391" remote="github" revision="d3fdffbf59f5b1116307123362abed59e083ec74" upstream="oss/lineage-24.0-6.18" />
-  <project path="kernel/meizu/m2391-modules" name="baizhi958216/android_kernel_meizu_m2391-modules" remote="github" revision="afe155989dd9d2a369d755cd6a852ed7ad41b940" upstream="oss/lineage-24.0-6.18" />
   <project path="prebuilts/kernel-build-tools" name="kernel/prebuilts/build-tools" remote="aosp" revision="811c6e2938d53b3c318d7635b03931601a68c765" upstream="main-kernel-2025" />
   <project path="prebuilts/tools-lineage" name="LineageOS/android_prebuilts_tools-lineage" remote="github" revision="7cf9452c82a0265d00e8c444f25639b7aa66969d" upstream="refs/heads/lineage-24.0" />
   <remove-project name="platform/system/core" path="system/core" />
@@ -60,7 +57,6 @@
   <project path="system/sepolicy" name="LineageOS/android_system_sepolicy" remote="github" revision="d61fd80832f558d52de026097d30d695634e8b0f" upstream="refs/heads/lineage-24.0" />
   <project path="vendor/codeaurora/telephony" name="LineageOS/android_vendor_codeaurora_telephony" remote="github" revision="d7cc05840b4ff02790742a8e71196479a2bdf671" upstream="refs/heads/lineage-24.0" />
   <project path="vendor/lineage" name="LineageOS/android_vendor_lineage" remote="github" revision="003f50ac49c2dd39b0801ff3f42b31471ca5b1d0" upstream="refs/heads/lineage-24.0" />
-  <project path="vendor/meizu/m2391" name="baizhi958216/android_vendor_meizu_m2391" remote="github" revision="fa53a8ebb44bec517e250d41aa3d830198b9fa73" upstream="oss/lineage-24.0-6.18" />
   <project path="vendor/qcom/opensource/audio-hal/st-hal-ar" name="LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal-ar" remote="github" revision="2b05733d2d7c0e6f3813d51ae0216160f4fef681" upstream="refs/heads/lineage-24.0" />
   <project path="vendor/qcom/opensource/commonsys-intf/audio" name="LineageOS/android_vendor_qcom_opensource_audio-commonsys-intf" remote="github" revision="50598b206c44cf5366dc6b00cb7173c616f233ec" upstream="refs/heads/lineage-24.0" />
   <project path="vendor/qcom/opensource/commonsys-intf/display" name="LineageOS/android_vendor_qcom_opensource_display-commonsys-intf" remote="github" revision="fbd3e92a492a2d192595e6ae0237cc5eb32f74cb" upstream="refs/heads/lineage-24.0" />
