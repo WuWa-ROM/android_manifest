@@ -2,6 +2,7 @@
 <manifest>
   <remote name="github" fetch="https://github.com" />
   <remote name="wuwa" fetch="." />
+  <remote name="lineage" fetch="https://github.com/LineageOS" />
   <remove-project name="platform/bootable/recovery" path="bootable/recovery" />
   <project path="bootable/recovery" name="LineageOS/android_bootable_recovery" remote="github" revision="1cdebe4061372e9abb5dc738002ad6c707f7c534" upstream="refs/heads/lineage-24.0" />
   <remove-project name="platform/build" path="build/make" />
@@ -31,18 +32,18 @@
   <project path="hardware/libhardware" name="LineageOS/android_hardware_libhardware" remote="github" revision="d7f13275b6a210f56110b46609a2e83b2feccd99" upstream="refs/heads/lineage-24.0" />
   <project path="hardware/lineage/compat" name="LineageOS/android_hardware_lineage_compat" remote="github" revision="f94b92825fe40b51ad03cc000abea3405ed148f4" upstream="refs/heads/lineage-24.0" />
   <project path="hardware/qcom-caf/bootctrl" name="LineageOS/android_hardware_qcom_bootctrl" remote="github" revision="25092672e644459db328b43fd1c7c57cbff65c91" upstream="lineage-24.0-caf" />
-  <project path="hardware/qcom-caf/common" name="LineageOS/android_hardware_qcom-caf_common" remote="github" revision="4c13a7e651086fc4332a609cff64d2af3d4e60fd" upstream="refs/heads/lineage-24.0">
+  <project path="hardware/qcom-caf/common" name="android_hardware_qcom-caf_common" remote="lineage" revision="4c13a7e651086fc4332a609cff64d2af3d4e60fd" upstream="refs/heads/lineage-24.0">
     <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
     <linkfile src="os_pickup_sepolicy_vndr.mk" dest="device/qcom/sepolicy_vndr/SEPolicy.mk" />
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8550/Android.bp" />
   </project>
-  <project path="hardware/qcom-caf/sm8550/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" remote="github" revision="6651285685a74501f26d47d84963230c1f7d8d3c" upstream="refs/heads/lineage-24.0-caf-sm8550" />
+  <project path="hardware/qcom-caf/sm8550/audio/agm" name="android_vendor_qcom_opensource_agm" remote="lineage" revision="6651285685a74501f26d47d84963230c1f7d8d3c" upstream="refs/heads/lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/audio/graphservices" name="LineageOS/android_vendor_qcom_opensource_audioreach-graphservices" remote="github" revision="1d2e82222dbc35b9b2cff966281cd2b7a26d081a" upstream="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/audio/pal" name="LineageOS/android_vendor_qcom_opensource_arpal-lx" remote="github" revision="462d44a916967014c80af1ed323946c623b839e3" upstream="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/audio/primary-hal" name="LineageOS/android_hardware_qcom_audio-ar" remote="github" revision="a674b233f85bb00f48705a72cf2c0f5a43dad045" upstream="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" remote="github" revision="a37a4556aceab0da28a60e21fd1b887fe83347c7" upstream="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/dataipa" name="LineageOS/android_vendor_qcom_opensource_dataipa" remote="github" revision="a964339653ed78a7638b391487aa63b932ce80b6" upstream="lineage-24.0-caf-sm8550" />
-  <project path="hardware/qcom-caf/sm8550/display" name="LineageOS/android_hardware_qcom_display" remote="github" revision="5f9e226c70fc469587a6b0497ee7c99c5c19156a" upstream="refs/heads/lineage-24.0-caf-sm8550" />
+  <project path="hardware/qcom-caf/sm8550/display" name="android_hardware_qcom_display" remote="lineage" revision="5f9e226c70fc469587a6b0497ee7c99c5c19156a" upstream="refs/heads/lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/thermal" name="LineageOS/android_hardware_qcom_thermal" remote="github" revision="e2ff2bbb4a90503f88d2caa103fb6ed483601043" upstream="refs/heads/lineage-24.0" />
   <project path="hardware/qcom-caf/wlan" name="LineageOS/android_hardware_qcom_wlan" remote="github" revision="721c1429f40242ab40dfd28ce23a180451ddf2a5" upstream="lineage-24.0-caf" />
   <project path="prebuilts/kernel-build-tools" name="kernel/prebuilts/build-tools" remote="aosp" revision="811c6e2938d53b3c318d7635b03931601a68c765" upstream="main-kernel-2025" />
