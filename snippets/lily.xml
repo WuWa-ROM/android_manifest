@@ -31,7 +31,6 @@
   <remove-project name="platform/hardware/libhardware" path="hardware/libhardware" />
   <project path="hardware/libhardware" name="LineageOS/android_hardware_libhardware" remote="github" revision="d7f13275b6a210f56110b46609a2e83b2feccd99" upstream="refs/heads/lineage-24.0" />
   <project path="hardware/lineage/compat" name="LineageOS/android_hardware_lineage_compat" remote="github" revision="f94b92825fe40b51ad03cc000abea3405ed148f4" upstream="refs/heads/lineage-24.0" />
-  <project path="hardware/lineage/interfaces" name="LineageOS/android_hardware_lineage_interfaces" remote="github" revision="4f6225db0d3c8cda1f59641fe0d7e53bd5e6449a" upstream="refs/heads/lineage-24.0" />
   <project path="hardware/qcom-caf/bootctrl" name="LineageOS/android_hardware_qcom_bootctrl" remote="github" revision="25092672e644459db328b43fd1c7c57cbff65c91" upstream="lineage-24.0-caf" />
   <project path="hardware/qcom-caf/common" name="android_hardware_qcom-caf_common" remote="wuwa" revision="3ca1445085cc404a43976e84b18974642fee6809" upstream="refs/heads/lily">
     <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
