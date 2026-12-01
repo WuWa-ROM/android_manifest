@@ -1,0 +1,38 @@
+# wuwa · lily
+
+鸣潮同人 Android ROM，首个产品是魅族 20 Pro（`wuwa_m2391`）。Android 17 对应项目版本 `lily`，系统保留设备代号 `m2391`，方便 Recovery 和 A/B OTA 校验机型。阿布原画内置为产品开机画面。
+
+## 源码
+
+`default.xml` 派生自 Google 的 `android-17.0.0_r1`。Framework、SystemUI、Settings、ART 和 Bionic 使用该 AOSP 标签。`snippets/lily.xml` 固定 SM8550 CAF HAL、Flyme vendor、Linux 6.18 内核和模块，并选用 LineageOS 的 Make、Soong、内核打包和旧硬件兼容实现。项目的分仓方式参考 [PixelOS Android 17](https://github.com/PixelOS-AOSP/android_manifest/tree/seventeen)。
+
+| 项目仓 | Android 源码路径 | wuwa 维护内容 |
+| --- | --- | --- |
+| android_manifest | .repo/manifests | 上游标签、仓库与提交映射 |
+| android_vendor_wuwa | vendor/wuwa | 手机产品配置、阿布开机画面和 OTA 目标 |
+| android_device_meizu_m2391 | device/meizu/m2391 | 产品注册与设备配置 |
+| android_hardware_qcom-caf_common | hardware/qcom-caf/common | 高通音频 multilib 配置 |
+| android_vendor_qcom_opensource_agm | hardware/qcom-caf/sm8550/audio/agm | AGM 的架构和编译兼容 |
+| android_hardware_qcom_display | hardware/qcom-caf/sm8550/display | 开机分辨率和 Linux 6.18 ION 兼容 |
+
+以上仓库均使用 `lily` 分支。项目尚在本地开发，先把表中各仓作为同级目录放到 Linux 的 `~/wuwa/repos/`。公开到 GitHub 时使用同一组织下的同名仓库。`wuwa` remote 的相对 URL 让同一份 manifest 可以从本地或 GitHub 使用。调整自有仓后，先提交代码，再更新清单中对应的 SHA。
+
+## 构建
+
+使用 x86-64 Linux 和大小写敏感文件系统。安装 Android 平台构建依赖、Git LFS 和 Google repo，预留源码和输出空间。源码目录与项目仓库分开放置。
+
+```bash
+mkdir -p ~/wuwa/src
+cd ~/wuwa/src
+git lfs install
+repo init -u "file://$HOME/wuwa/repos/android_manifest" -b lily \
+    --git-lfs --depth=1 --no-use-superproject
+repo sync -c -j12 --no-clone-bundle
+export SOONG_INCREMENTAL_ANALYSIS=false
+source build/envsetup.sh
+lunch wuwa_m2391 aosp_current userdebug
+m nothing
+m -j24 wuwa
+```
+
+在 `out/target/product/m2391/` 核对目标文件 `wuwa-lily-m2391.zip` 与 `.sha256sum`。完整构建、OTA 离线检查和刷机验证分别记录在维护工作区的 `docs/wuwa.md`。
