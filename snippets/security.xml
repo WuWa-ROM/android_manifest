@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <!-- Google ASB trees whose history includes the Android 17 CP2A release. -->
+  <!-- Google ASB trees integrating CP2A and the November security changes. -->
   <extend-project name="platform/bionic" path="bionic" revision="refs/tags/android-security-17.0.0_r3" />
   <extend-project name="platform/external/aac" path="external/aac" revision="refs/tags/android-security-17.0.0_r3" />
   <extend-project name="platform/external/avb" path="external/avb" revision="refs/tags/android-security-17.0.0_r3" />
@@ -37,4 +37,6 @@
   <extend-project name="platform/system/libfmq" path="system/libfmq" revision="refs/tags/android-security-17.0.0_r3" />
   <extend-project name="platform/system/libufdt" path="system/libufdt" revision="refs/tags/android-security-17.0.0_r3" />
   <extend-project name="trusty/lib" path="trusty/user/base" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/external/libopenapv" path="external/libopenapv" revision="refs/tags/android-security-17.0.0_r3" />
+  <extend-project name="platform/packages/providers/ContactsProvider" path="packages/providers/ContactsProvider" revision="refs/tags/android-security-17.0.0_r3" />
 </manifest>
