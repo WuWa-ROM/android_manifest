@@ -9,6 +9,7 @@
 | 项目仓 | Android 源码路径 | wuwa 维护内容 |
 | --- | --- | --- |
 | android_manifest | .repo/manifests | 上游标签、仓库与提交映射 |
+| android_build | build/make | 选择 AOSP system_server 类路径，保留 inline 内核与 OTA 规则 |
 | android_build_soong | build/soong | 硬件构建扩展，允许纯 AOSP 的资源叠加层只链接 framework-res |
 | android_frameworks_av | frameworks/av | 合并 Google CP2A 发布线与 11 月安全媒体修复，移植动态 HIDL USB 音频路由修复 |
 | android_vendor_wuwa | vendor/wuwa | 手机产品配置、阿布开机画面和 OTA 目标 |
