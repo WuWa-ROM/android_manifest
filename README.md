@@ -51,4 +51,4 @@ m nothing
 m -j24 wuwa
 ```
 
-在 `out/target/product/m2391/` 核对目标文件 `wuwa-lily-m2391.zip` 与 `.sha256sum`。完整构建、OTA 离线检查和刷机验证分别记录在维护工作区的 `docs/wuwa.md`。
+在 `out/target/product/m2391/` 核对 OTA 和同名的 `.zip.sha256sum` 文件。包名使用 OTA 内的构建时间，按北京时间取八位日期，例如 `WuWaROM-lily-20261201-m2391-Community-Stable.zip`。完整构建、OTA 离线检查和刷机验证分别记录在维护工作区的 `docs/wuwa.md`。
