@@ -78,42 +78,42 @@
   <project path="vendor/qcom/opensource/usb" name="LineageOS/android_vendor_qcom_opensource_usb" remote="github" revision="0d32cd0034b767aa8a6b5fbc8516570af8cf3e5f" upstream="refs/heads/lineage-24.0" />
   <project path="vendor/wuwa" name="android_vendor_wuwa" remote="wuwa" revision="1ea3efecf81a3457f28d58f1456bd29e0c33c2d2" upstream="refs/heads/lily" />
   <remove-project name="platform/frameworks/av" path="frameworks/av" />
-  <project path="frameworks/av" name="android_frameworks_av" remote="wuwa" revision="a6c64809f6f4f8857283c1f8d1132f3a33461b0c" upstream="refs/heads/lily" />
+  <project path="frameworks/av" name="android_frameworks_av" remote="wuwa" revision="cca60827d110d28b7db96ddbb5ed6b4693c8d0b4" upstream="refs/heads/lily" />
   <remove-project name="kernel/configs" path="kernel/configs" />
   <project path="kernel/configs" name="LineageOS/android_kernel_configs" remote="github" revision="200b3987b78fc25015bf826b281f0c3851daf146" upstream="refs/heads/lineage-24.0" />
   <remove-project name="platform/external/gptfdisk" path="external/gptfdisk" />
   <project path="external/gptfdisk" name="LineageOS/android_external_gptfdisk" remote="github" revision="1b4c182411747173deb1a5cccdcdd3d36b87295b" upstream="refs/heads/lineage-24.0" />
   <remove-project name="platform/frameworks/native" path="frameworks/native" />
-  <project path="frameworks/native" name="android_frameworks_native" remote="wuwa" revision="1ef404c71e1a08de61de3583db1f5ab980fd5209" upstream="refs/heads/lily" />
+  <project path="frameworks/native" name="android_frameworks_native" remote="wuwa" revision="e7528ffde732b24d6b95c909625dcb00aea10590" upstream="refs/heads/lily" />
   <project path="external/json-c" name="LineageOS/android_external_json-c" remote="github" revision="53b84fa96d174d7debafa3ac560dc36271872637" upstream="refs/heads/lineage-24.0" />
   <project path="external/ant-wireless/hidl" name="LineageOS/android_external_ant-wireless_hidl" remote="github" revision="ce589dc08e4215b063bfac73eb7b9b52cf46d944" upstream="refs/heads/lineage-24.0" />
   <project path="vendor/qcom/opensource/healthd-ext" name="LineageOS/android_vendor_qcom_opensource_healthd-ext" remote="github" revision="9bdd090e6b5797d339e96b060c03412f36993554" upstream="refs/heads/lineage-24.0" />
   <remove-project name="platform/art" path="art" />
-  <project path="art" name="android_art" remote="wuwa" revision="0c1e65fb2d229aeaab89eb8a21c45066024f0633" upstream="refs/heads/lily" />
+  <project path="art" name="android_art" remote="wuwa" revision="7da9db0cfac5c1c866c191a6e753a76512df4cb8" upstream="refs/heads/lily" />
   <remove-project name="platform/packages/modules/Bluetooth" path="packages/modules/Bluetooth" />
-  <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="wuwa" revision="611a40fe42ae8871dfe129e984a8cf4f53280577" upstream="refs/heads/lily" />
+  <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="wuwa" revision="cbdd37a0db7ae88b053ee52921e38ab6256a986a" upstream="refs/heads/lily" />
   <remove-project name="platform/packages/services/Telephony" path="packages/services/Telephony" />
-  <project path="packages/services/Telephony" name="android_packages_services_Telephony" remote="wuwa" revision="8366c048192c67896dbeb1749e77315e2078005c" upstream="refs/heads/lily" />
+  <project path="packages/services/Telephony" name="android_packages_services_Telephony" remote="wuwa" revision="5253acf9760001d3a394c6f4c7b3ce337eab1112" upstream="refs/heads/lily" />
   <remove-project name="platform/external/mksh" path="external/mksh" />
   <project path="external/mksh" name="LineageOS/android_external_mksh" remote="github" revision="35d7cce387b94c2a33fd3e64a48301552fce7fd5" upstream="refs/heads/lineage-24.0" />
   <remove-project name="platform/external/e2fsprogs" path="external/e2fsprogs" />
   <project path="external/e2fsprogs" name="LineageOS/android_external_e2fsprogs" remote="github" revision="347a1592a840e193b9c52674227d72c9c3cc1a69" upstream="refs/heads/lineage-24.0" />
   <remove-project name="platform/development" path="development" />
-  <project path="development" name="android_development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" remote="wuwa" revision="3ebab0484a1d7bff33d7eef98a9379ae97d0cb1f" upstream="refs/heads/lily" />
+  <project path="development" name="android_development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" remote="wuwa" revision="d9b994326f6b471e1119a1eb45d0c826f88dce8d" upstream="refs/heads/lily" />
   <remove-project name="platform/frameworks/base" path="frameworks/base" />
-  <project path="frameworks/base" name="android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="wuwa" revision="f6557a8a33a38cc8768e05a02c32ffed25a9ef05" upstream="refs/heads/lily" />
+  <project path="frameworks/base" name="android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="wuwa" revision="cbba7df6614cc74cfa25fdc6b0304ce7646c03ea" upstream="refs/heads/lily" />
   <remove-project name="platform/frameworks/opt/telephony" path="frameworks/opt/telephony" />
-  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" groups="pdk,sysui-studio" remote="wuwa" revision="b2a391df578ec8fcc33c449b0ce012070ba481ef" upstream="refs/heads/lily" />
+  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" groups="pdk,sysui-studio" remote="wuwa" revision="e76cbba21558d929818fa4a20fd629f696b7a1c1" upstream="refs/heads/lily" />
   <remove-project name="platform/packages/apps/Settings" path="packages/apps/Settings" />
-  <project path="packages/apps/Settings" name="android_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="wuwa" revision="809ba9c0418a4571bc8d0153e8ac1963ff1d633a" upstream="refs/heads/lily" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="wuwa" revision="a98d5c8db7c2e5db4ff015309e440599294a30d3" upstream="refs/heads/lily" />
   <remove-project name="platform/packages/modules/Nfc" path="packages/modules/Nfc" />
-  <project path="packages/modules/Nfc" name="android_packages_modules_Nfc" groups="pdk-cw-fs,pdk-fs" remote="wuwa" revision="fb513aa41801f08daf41d338743a000d4cae76e7" upstream="refs/heads/lily" />
+  <project path="packages/modules/Nfc" name="android_packages_modules_Nfc" groups="pdk-cw-fs,pdk-fs" remote="wuwa" revision="ce488bf6db13e9b433858279a4dad857f2e1b784" upstream="refs/heads/lily" />
   <remove-project name="platform/packages/modules/Uwb" path="packages/modules/Uwb" />
-  <project path="packages/modules/Uwb" name="android_packages_modules_Uwb" groups="pdk-cw-fs,pdk-fs" remote="wuwa" revision="1b6ba600b04a6d99abacf7aa714d683493a3a847" upstream="refs/heads/lily" />
+  <project path="packages/modules/Uwb" name="android_packages_modules_Uwb" groups="pdk-cw-fs,pdk-fs" remote="wuwa" revision="0a85adff92b49b938a9475c725487465bdbd84b0" upstream="refs/heads/lily" />
   <remove-project name="platform/packages/providers/TelephonyProvider" path="packages/providers/TelephonyProvider" />
-  <project path="packages/providers/TelephonyProvider" name="android_packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" remote="wuwa" revision="9638bd6c4cc9cde2574b81e6a41c5e7938b19301" upstream="refs/heads/lily" />
+  <project path="packages/providers/TelephonyProvider" name="android_packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" remote="wuwa" revision="1547918c6c28931869baf99060abb924e5232ad3" upstream="refs/heads/lily" />
   <remove-project name="platform/packages/services/Telecomm" path="packages/services/Telecomm" />
-  <project path="packages/services/Telecomm" name="android_packages_services_Telecomm" groups="pdk-cw-fs,pdk-fs" remote="wuwa" revision="1ec20addee3f44e3ce3bc0373945cf1f577a95fd" upstream="refs/heads/lily" />
+  <project path="packages/services/Telecomm" name="android_packages_services_Telecomm" groups="pdk-cw-fs,pdk-fs" remote="wuwa" revision="00b91dade19926b61b20b744d753ed04af166189" upstream="refs/heads/lily" />
   <remove-project name="platform/system/fs/fs_mgr" path="system/fs/fs_mgr" />
-  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" groups="pdk" remote="wuwa" revision="382ccce2ef465274394107fc6222415552b7fc22" upstream="refs/heads/lily" />
+  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" groups="pdk" remote="wuwa" revision="f9f21638f93646998fe45e2ac6f2c082d43cbae8" upstream="refs/heads/lily" />
 </manifest>
